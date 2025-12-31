@@ -65,4 +65,4 @@ Backend: http://localhost:5000 | Frontend: http://localhost:3000
 
 ## Live URL
 
-TBD (not deployed yet).
+Link: https://project-pulse-ochre.vercel.app/login
